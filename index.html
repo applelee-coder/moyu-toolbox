@@ -20,7 +20,7 @@
   "applicationCategory": "LifestyleApplication",
   "operatingSystem": "macOS 13+",
   "inLanguage": "zh-CN",
-  "softwareVersion": "2.7.1",
+  "softwareVersion": "2.7.2",
   "isAccessibleForFree": true,
   "offers": {
     "@type": "Offer",
@@ -28,19 +28,21 @@
     "priceCurrency": "CNY"
   }
 }</script>
-<link rel="icon" href="fish.webp"><link rel="stylesheet" href="site.css"><script defer src="site.js"></script>
+<link rel="icon" href="fish.webp"><link rel="stylesheet" href="site.css"><script defer src="site.js?v=2.7.2"></script>
+<meta name="moyu-metrics" content="https://moyu-metrics.quarendenldm.workers.dev/v1/event">
+<script defer src="site-download.js"></script>
 </head>
 <body id="top">
 <header class="wrap"><a class="brand" href="#top"><img src="fish.webp" alt="">摸鱼百宝箱</a>
 <button id="menu" aria-expanded="false" aria-controls="nav" aria-label="导航菜单">☰</button>
-<nav id="nav"><a href="#features">功能介绍</a><a href="#install">安装帮助</a><a href="#faq">常见问题</a><button data-show="versions">v2.7.1</button></nav></header>
+<nav id="nav"><a href="#features">功能介绍</a><a href="#install">安装帮助</a><a href="#faq">常见问题</a><button data-show="versions">v2.7.2</button></nav></header>
 <main>
 <section class="wrap hero">
 <div class="words"><h1>上班<em>摸鱼</em>，<br>强脑健体。</h1>
 <p class="lead">到点提醒，做你的健康搭子</p>
 <p>动一动，喝口水，再记个单词。</p>
 <div class="actions"><button class="primary" id="primary" data-show="mac">免费下载 Mac 版</button><button id="secondary" data-show="win">Windows 版</button><a href="#look">看看界面</a></div>
-<p class="note" id="compat">macOS 13 及以上 · Apple 芯片和 Intel · 内测版 6.4 MB</p></div>
+<p class="note" id="compat">macOS 13 及以上 · Apple 芯片和 Intel · 已公证 · 6.6 MB</p></div>
 <button class="mascot" aria-label="听听小鱼在想什么"><span aria-live="polite">我在忙，忙着勾脚</span><img src="desk.webp" fetchpriority="high" width="1448" height="1086" alt="系着领带的小鱼靠在办公椅上，尾巴搭着键盘"></button>
 </section>
 <section id="features" aria-label="四个功能"><div class="wrap row">
@@ -68,19 +70,19 @@
 <div id="windows" hidden><p>Windows 版正在适配，尚未提供经过验证的安装包。Mac 的 DMG 文件无法在 Windows 上运行。</p><button class="primary" data-show="versions">查看版本进度</button></div>
 </div>
 <div id="faq"><h3>常见问题</h3>
-<details open><summary>系统提示无法验证开发者，怎么办？</summary><p>Mac 内测版暂未通过 Apple 公证。若系统拦截，请停止安装，保留安全设置，等待公证版。</p></details>
+<details open><summary>旧版打不开，怎么办？</summary><p>请退出旧版，从本页下载 2.7.2，再拖入「应用程序」替换旧版。首次启动时，系统可能显示签名方 aoqiang he。如仍提示无法验证或已损坏，请停止安装，保留系统安全设置。</p></details>
 <details><summary>提醒会打断工作吗？</summary><p>只在菜单栏、Dock 和首页显示标记。点 − 最小化后继续提醒，点 × 则完全退出。在设置的「通用」中可选择登录时启动。</p></details>
 <details><summary>怎么统计活跃时间？</summary><p>Mac 版每 5 秒读取系统空闲时长，无操作 1 分钟暂停累计，5 分钟清零。只阅读屏幕可能被视为空闲。</p></details>
-<details><summary>怎样更新应用和词库？</summary><p>词库按月自动同步，离线时用缓存。内测期间可以从本页获取新版，先退出旧版再替换应用。</p></details></div>
+<details><summary>怎样更新应用和词库？</summary><p>词库按月自动同步，离线时用缓存。可以从本页获取新版，先退出旧版再替换应用。</p></details></div>
 </div></section>
 </main>
 <footer class="wrap"><a href="#top" class="brand"><img src="fish.webp" alt="">摸鱼百宝箱</a><button data-show="versions">版本记录</button><button data-show="privacy">隐私说明</button><a href="#top">回到顶部</a></footer>
 <dialog id="mac" aria-labelledby="mtitle"><button class="close" aria-label="关闭">×</button><img src="fish.webp" alt="">
-<h2 id="mtitle">把小鱼带回 Mac？</h2><p>v2.7.1 · DMG · 约 6.4 MB<br>macOS 13 或以上，支持 Apple 芯片和 Intel。</p>
-<details><summary>安装包校验值</summary><p style="overflow-wrap:anywhere;font-size:.9rem">SHA-256<br>2bc5c6c8f62a1ed1f99cc95742467976724e801423d9db7d7e1f5b4c430a9c8f</p></details><p class="warn">内测版尚未通过 Apple 公证，可能被系统拦截。遇到拦截时，请保留安全设置，等待公证版。</p>
-<a class="primary" id="download" href="Moyu-2.7.1.dmg" download>下载内测版</a><p role="status" id="result"></p><a href="#install">查看安装步骤</a></dialog>
+<h2 id="mtitle">把小鱼带回 Mac？</h2><p>v2.7.2 · DMG · 约 6.6 MB<br>macOS 13 或以上，支持 Apple 芯片和 Intel。</p>
+<details><summary>安装包校验值</summary><p style="overflow-wrap:anywhere;font-size:.9rem">SHA-256<br><span id="checksum">ee376136c09cfc6084ee5efe893196506b196f89be8cec327468687a6d2b6851</span></p></details><details id="installHelp" open><summary>已通过 Apple 公证</summary><p>打开 DMG，将小鱼拖入 Applications。首次打开时，系统可能显示签名方 aoqiang he。</p></details><label hidden style="font-size:13px"><input type="checkbox" autocomplete="off" style="width:auto" id="analytics-consent"> 自愿分享安装包校验通过次数和大致地区，随机浏览器标识保留 30 天。</label><p></p>
+<a class="primary" id="download" href="Moyu-2.7.2.dmg" download>下载 Mac 版</a><p role="status" id="result"></p><a href="#install">安装步骤</a> · <a href="Moyu-2.7.2.dmg" download>直接下载，手动校验</a></dialog>
 <dialog id="win"><button class="close" aria-label="关闭">×</button><h2>Windows 版</h2><p>正在适配。完成 Windows 实机验证后，这里会提供安装包。</p><button data-show="versions">查看版本进度</button></dialog>
-<dialog id="privacy"><button class="close" aria-label="关闭">×</button><h2>隐私说明</h2><p>桌面应用无需单独注册。打卡、练习与设置保存在本机。活跃提醒只读取系统空闲时长，不读取按键内容、屏幕和浏览历史。</p><p>官网托管、检查新版和从 GitHub 同步词库会产生普通网络请求，服务方可能收到 IP 地址等连接信息。应用不随请求上传学习记录。官网未接入第三方统计。</p></dialog>
-<dialog id="versions"><button class="close" aria-label="关闭">×</button><h2>版本记录</h2><h3>Mac 2.7.1 · 内测</h3><p>已接入官网版本检查。在「设置 → 通用」里可手动检查新版。</p><h3>Mac 2.7 · 内测</h3><p>支持 Apple 芯片与 Intel。改用 DMG 安装包，新增首次引导、登录时启动和版本检查入口。</p><h3>Mac 2.6</h3><p>最小化会暂停跟练，关闭会保存记录并退出。</p><h3>Windows</h3><p>正在适配，尚未开放下载。</p></dialog>
+<dialog id="privacy"><button class="close" aria-label="关闭">×</button><h2>隐私说明</h2><p>桌面应用无需单独注册。打卡、练习与设置保存在本机。活跃提醒只读取系统空闲时长，不读取按键内容、屏幕和浏览历史。</p><p>官网托管、检查新版和从 GitHub 同步词库会产生普通网络请求，服务方可能收到 IP 地址等连接信息。应用不随请求上传学习记录。自愿参与统计时，Cloudflare 会根据下载请求的 IP 估算国家和省州。统计库记录随机标识的摘要、版本、日期、安装包校验通过次数与地区，或应用首次参与和当日活跃标记。两类标识独立，记录保留 30 天，不保存原始 IP 和练习内容。应用内可在「设置 → 通用」关闭。</p></dialog>
+<dialog id="versions"><button class="close" aria-label="关闭">×</button><h2>版本记录</h2><h3>Mac 2.7.2</h3><p>已通过 Apple 公证。支持自愿分享使用统计，可在「设置 → 通用」关闭。</p><h3>Mac 2.7.1 · 内测</h3><p>已接入官网版本检查。在「设置 → 通用」里可手动检查新版。</p><h3>Mac 2.7 · 内测</h3><p>支持 Apple 芯片与 Intel。改用 DMG 安装包，新增首次引导、登录时启动和版本检查入口。</p><h3>Mac 2.6</h3><p>最小化会暂停跟练，关闭会保存记录并退出。</p><h3>Windows</h3><p>正在适配，尚未开放下载。</p></dialog>
 <dialog id="share"><button class="close" aria-label="关闭">×</button><h2 id="tip">复制官网链接</h2><p id="hint">回到 Mac 打开网址，即可下载安装。</p><input aria-label="官网网址" readonly></dialog>
 </body></html>

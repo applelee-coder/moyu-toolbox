@@ -8,7 +8,7 @@ if(mobile){
  const below=$('#instructions button');below.textContent=first.textContent;below.dataset.show='share';
 }else if(win){
  first.textContent='Windows 版进度';first.dataset.show='win';second.textContent='下载 Mac 版';second.dataset.show='mac';
- $('#compat').textContent='Windows 版适配中 · Mac 版已开放内测';
+ $('#compat').textContent='Windows 版适配中 · Mac 版已通过 Apple 公证';
 }
 function tabs(w){
  $('#wt').setAttribute('aria-pressed',String(w));$('#mt').setAttribute('aria-pressed',String(!w));
@@ -39,7 +39,6 @@ document.addEventListener('click',async e=>{
  dialog.showModal();
 });
 $('#share input').onclick=e=>e.target.select();
-$('#download').onclick=e=>{$('#result').textContent='请在浏览器的下载列表中查看。若未开始，可重试。';e.currentTarget.textContent='重新下载'};
 const fish=$('.mascot'),lines=['我在忙，忙着勾脚','尾巴在动，也算运动吧？','喝水也算工位团建','今天的单词是 break'];
 let n=0;
 fish.onclick=()=>{$('.mascot span').textContent=lines[++n%lines.length];if(!matchMedia('(prefers-reduced-motion: reduce)').matches) $('.mascot img').animate([{transform:'rotate(0)'},{transform:'rotate(-3deg)'},{transform:'rotate(1deg)'},{transform:'rotate(0)'}],{duration:430})};
