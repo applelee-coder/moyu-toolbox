@@ -2,12 +2,12 @@
 <html lang="zh-CN">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<meta property="og:image" content="https://applelee-coder.github.io/moyu-toolbox/desk.webp"><title>摸鱼百宝箱官网｜Mac 久坐提醒、喝水打卡与英语学习</title>
-<meta name="description" content="摸鱼百宝箱是一款免费的 Mac 桌面提醒工具。根据电脑活跃时长提醒你起身活动，跟着两分钟动画练习提肛和勾脚，定时喝水、背单词、练造句。支持 macOS 13 及以上版本。">
+<meta property="og:image" content="https://applelee-coder.github.io/moyu-toolbox/desk.webp"><title>摸鱼百宝箱官网｜Mac 版与 Windows 内测版下载</title>
+<meta name="description" content="摸鱼百宝箱是一款免费的桌面提醒工具。根据电脑活跃时长提醒你起身活动，跟着两分钟动画练习提肛和勾脚，定时喝水、背单词、练造句。支持 macOS 13 及以上版本，Windows 10 / 11 已开放内测。">
 <link rel="canonical" href="https://applelee-coder.github.io/moyu-toolbox/">
 <meta property="og:url" content="https://applelee-coder.github.io/moyu-toolbox/">
-<meta property="og:title" content="摸鱼百宝箱官网｜Mac 久坐提醒、喝水打卡与英语学习">
-<meta property="og:description" content="摸鱼百宝箱是一款免费的 Mac 桌面提醒工具。根据电脑活跃时长提醒你起身活动，跟着两分钟动画练习提肛和勾脚，定时喝水、背单词、练造句。支持 macOS 13 及以上版本。">
+<meta property="og:title" content="摸鱼百宝箱官网｜Mac 版与 Windows 内测版下载">
+<meta property="og:description" content="摸鱼百宝箱是一款免费的桌面提醒工具。根据电脑活跃时长提醒你起身活动，跟着两分钟动画练习提肛和勾脚，定时喝水、背单词、练造句。支持 macOS 13 及以上版本，Windows 10 / 11 已开放内测。">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="zh_CN">
 <script type="application/ld+json">{
@@ -16,11 +16,10 @@
   "name": "摸鱼百宝箱",
   "url": "https://applelee-coder.github.io/moyu-toolbox/",
   "image": "https://applelee-coder.github.io/moyu-toolbox/desk.webp",
-  "description": "摸鱼百宝箱是一款免费的 Mac 桌面提醒工具。根据电脑活跃时长提醒你起身活动，跟着两分钟动画练习提肛和勾脚，定时喝水、背单词、练造句。支持 macOS 13 及以上版本。",
+  "description": "摸鱼百宝箱是一款免费的桌面提醒工具。根据电脑活跃时长提醒你起身活动，跟着两分钟动画练习提肛和勾脚，定时喝水、背单词、练造句。支持 macOS 13 及以上版本，Windows 10 / 11 已开放内测。",
   "applicationCategory": "LifestyleApplication",
-  "operatingSystem": "macOS 13+",
+  "operatingSystem": ["macOS 13+", "Windows 10 / 11 (Beta)"],
   "inLanguage": "zh-CN",
-  "softwareVersion": "2.7.2",
   "isAccessibleForFree": true,
   "offers": {
     "@type": "Offer",
@@ -28,20 +27,28 @@
     "priceCurrency": "CNY"
   }
 }</script>
-<link rel="icon" href="fish.webp"><link rel="stylesheet" href="site.css"><script defer src="site.js?v=2.7.2"></script>
+<link rel="icon" href="fish.webp"><link rel="stylesheet" href="site.css"><script defer src="site-beta1.js"></script>
 <meta name="moyu-metrics" content="https://moyu-metrics.quarendenldm.workers.dev/v1/event">
 <script defer src="site-download.js"></script>
-</head>
+<style>
+.beta-label{display:inline-block;color:#83500c;background:#fff0cc;font-size:14px;font-weight:700;border-radius:24px;padding:4px 13px}
+#win .win-guide{border-radius:14px;background:var(--mint);padding:14px 16px}
+#win .win-note,#win-status,#win small,#win details p{font-size:.92rem;color:#405e59}
+#win-status:empty{margin:0}#win small{display:block}#win .primary{width:100%}
+.feedback{color:var(--teal);text-decoration:underline;text-underline-offset:4px}
+#win h2{font-size:clamp(1.25rem,5vw,1.65rem)}
+#win[open]{max-height:90vh;overflow-y:auto}
+</style></head>
 <body id="top">
 <header class="wrap"><a class="brand" href="#top"><img src="fish.webp" alt="">摸鱼百宝箱</a>
 <button id="menu" aria-expanded="false" aria-controls="nav" aria-label="导航菜单">☰</button>
-<nav id="nav"><a href="#features">功能介绍</a><a href="#install">安装帮助</a><a href="#faq">常见问题</a><button data-show="versions">v2.7.2</button></nav></header>
+<nav id="nav"><a href="#features">功能介绍</a><a href="#install">安装帮助</a><a href="#faq">常见问题</a><button data-show="versions">版本记录</button></nav></header>
 <main>
 <section class="wrap hero">
 <div class="words"><h1>上班<em>摸鱼</em>，<br>强脑健体。</h1>
 <p class="lead">到点提醒，做你的健康搭子</p>
 <p>动一动，喝口水，再记个单词。</p>
-<div class="actions"><button class="primary" id="primary" data-show="mac">免费下载 Mac 版</button><button id="secondary" data-show="win">Windows 版</button><a href="#look">看看界面</a></div>
+<div class="actions"><button class="primary" id="primary" data-show="mac">免费下载 Mac 版</button><button id="secondary" data-show="win">Windows 内测版</button><a href="#look">看看界面</a></div>
 <p class="note" id="compat">macOS 13 及以上 · Apple 芯片和 Intel · 已公证 · 6.6 MB</p></div>
 <button class="mascot" aria-label="听听小鱼在想什么"><span aria-live="polite">我在忙，忙着勾脚</span><img src="desk.webp" fetchpriority="high" width="1448" height="1086" alt="系着领带的小鱼靠在办公椅上，尾巴搭着键盘"></button>
 </section>
@@ -64,15 +71,16 @@
 </section>
 <section id="install"><div class="wrap columns">
 <div><h2>把小鱼带到工位</h2>
-<div class="tabs"><button aria-pressed="true" id="mt">Mac</button><button aria-pressed="false" id="wt">Windows</button></div>
+<div class="tabs"><button aria-pressed="true" id="mt">Mac</button><button aria-pressed="false" id="wt">Windows 内测版</button></div>
 <div id="instructions"><ol><li>点苹果菜单里的「关于本机」，确认系统为 macOS 13 或以上。</li><li>打开 DMG，把「摸鱼百宝箱」拖入 Applications（应用程序）。</li><li>从「应用程序」打开，点顶部菜单栏的小鱼查看提醒。</li></ol>
 <button class="primary" data-show="mac">免费下载 Mac 版</button></div>
-<div id="windows" hidden><p>Windows 版正在适配，尚未提供经过验证的安装包。Mac 的 DMG 文件无法在 Windows 上运行。</p><button class="primary" data-show="versions">查看版本进度</button></div>
+<div id="windows" hidden><ol><li>准备 Windows 10 或 11 电脑，需要 .NET Framework 4.8。</li><li>右键点击下载的 ZIP，选择「全部解压」。</li><li>打开解压后的文件夹，双击 Moyu.exe。最小化后，点系统托盘的小鱼可返回。</li></ol><button class="primary" data-show="win">下载 Windows 内测版</button></div>
 </div>
 <div id="faq"><h3>常见问题</h3>
-<details open><summary>旧版打不开，怎么办？</summary><p>请退出旧版，从本页下载 2.7.2，再拖入「应用程序」替换旧版。首次启动时，系统可能显示签名方 aoqiang he。如仍提示无法验证或已损坏，请停止安装，保留系统安全设置。</p></details>
-<details><summary>提醒会打断工作吗？</summary><p>只在菜单栏、Dock 和首页显示标记。点 − 最小化后继续提醒，点 × 则完全退出。在设置的「通用」中可选择登录时启动。</p></details>
-<details><summary>怎么统计活跃时间？</summary><p>Mac 版每 5 秒读取系统空闲时长，无操作 1 分钟暂停累计，5 分钟清零。只阅读屏幕可能被视为空闲。</p></details>
+<details><summary>Windows 内测版怎么反馈问题？</summary><p>请写明系统版本、操作步骤和实际现象。反馈公开可见，请隐去个人信息。<br><a class="feedback" href="https://github.com/applelee-coder/moyu-toolbox/issues" target="_blank" rel="noopener noreferrer">在 GitHub 反馈问题 ↗</a></p></details>
+<details open><summary>Mac 旧版打不开，怎么办？</summary><p>请退出旧版，从本页下载 2.7.2，再拖入「应用程序」替换旧版。首次启动时，系统可能显示签名方 aoqiang he。如仍提示无法验证或已损坏，请停止安装，保留系统安全设置。</p></details>
+<details><summary>提醒会打断工作吗？</summary><p>Mac 在菜单栏、Dock 和首页显示标记，Windows 内测版在系统托盘和首页显示提醒。点 − 最小化后继续提醒，点 × 则完全退出。可在设置里选择登录时启动。</p></details>
+<details><summary>怎么统计活跃时间？</summary><p>应用每 5 秒读取系统空闲时长，无操作 1 分钟暂停累计，5 分钟清零。只阅读屏幕可能被视为空闲。</p></details>
 <details><summary>怎样更新应用和词库？</summary><p>词库按月自动同步，离线时用缓存。可以从本页获取新版，先退出旧版再替换应用。</p></details></div>
 </div></section>
 </main>
@@ -81,8 +89,19 @@
 <h2 id="mtitle">把小鱼带回 Mac？</h2><p>v2.7.2 · DMG · 约 6.6 MB<br>macOS 13 或以上，支持 Apple 芯片和 Intel。</p>
 <details><summary>安装包校验值</summary><p style="overflow-wrap:anywhere;font-size:.9rem">SHA-256<br><span id="checksum">ee376136c09cfc6084ee5efe893196506b196f89be8cec327468687a6d2b6851</span></p></details><details id="installHelp" open><summary>已通过 Apple 公证</summary><p>打开 DMG，将小鱼拖入 Applications。首次打开时，系统可能显示签名方 aoqiang he。</p></details><label hidden style="font-size:13px"><input type="checkbox" autocomplete="off" style="width:auto" id="analytics-consent"> 自愿分享安装包校验通过次数和大致地区，随机浏览器标识保留 30 天。</label><p></p>
 <a class="primary" id="download" href="Moyu-2.7.2.dmg" download>下载 Mac 版</a><p role="status" id="result"></p><a href="#install">安装步骤</a> · <a href="Moyu-2.7.2.dmg" download>直接下载，手动校验</a></dialog>
-<dialog id="win"><button class="close" aria-label="关闭">×</button><h2>Windows 版</h2><p>正在适配。完成 Windows 实机验证后，这里会提供安装包。</p><button data-show="versions">查看版本进度</button></dialog>
-<dialog id="privacy"><button class="close" aria-label="关闭">×</button><h2>隐私说明</h2><p>桌面应用无需单独注册。打卡、练习与设置保存在本机。活跃提醒只读取系统空闲时长，不读取按键内容、屏幕和浏览历史。</p><p>官网托管、检查新版和从 GitHub 同步词库会产生普通网络请求，服务方可能收到 IP 地址等连接信息。应用不随请求上传学习记录。自愿参与统计时，Cloudflare 会根据下载请求的 IP 估算国家和省州。统计库记录随机标识的摘要、版本、日期、安装包校验通过次数与地区，或应用首次参与和当日活跃标记。两类标识独立，记录保留 30 天，不保存原始 IP 和练习内容。应用内可在「设置 → 通用」关闭。</p></dialog>
-<dialog id="versions"><button class="close" aria-label="关闭">×</button><h2>版本记录</h2><h3>Mac 2.7.2</h3><p>已通过 Apple 公证。支持自愿分享使用统计，可在「设置 → 通用」关闭。</p><h3>Mac 2.7.1 · 内测</h3><p>已接入官网版本检查。在「设置 → 通用」里可手动检查新版。</p><h3>Mac 2.7 · 内测</h3><p>支持 Apple 芯片与 Intel。改用 DMG 安装包，新增首次引导、登录时启动和版本检查入口。</p><h3>Mac 2.6</h3><p>最小化会暂停跟练，关闭会保存记录并退出。</p><h3>Windows</h3><p>正在适配，尚未开放下载。</p></dialog>
-<dialog id="share"><button class="close" aria-label="关闭">×</button><h2 id="tip">复制官网链接</h2><p id="hint">回到 Mac 打开网址，即可下载安装。</p><input aria-label="官网网址" readonly></dialog>
+<dialog id="win" aria-labelledby="win-title">
+<button class="close" aria-label="关闭">×</button>
+<span class="beta-label">内测版 1</span>
+<h2 id="win-title">摸鱼百宝箱 · Windows</h2>
+<p>Windows 10 / 11 · ZIP · 4.4 MB<br>需要 .NET Framework 4.8</p>
+<p class="win-guide">右键点击 ZIP，选择「全部解压」，再双击 <strong>Moyu.exe</strong>。本版未签名，如被系统拦截，请停止运行并保留安全设置。</p>
+<p class="win-note">已通过 22 项自动化检查。Windows 10 / 11 的首次启动、托盘提醒、锁屏恢复和英语发音仍待实测。</p>
+<a class="primary" id="win-download" href="Moyu-Windows-Beta-1.zip" download>下载 Windows 内测版</a>
+<p role="status" id="win-status"></p>
+<details><summary>ZIP 文件校验值</summary><p style="overflow-wrap:anywhere">SHA-256<br><span id="win-sha">e574db19294c3e78cde2821f4292194a54bac5275c1c6dcdd3d7b1d54002d046</span></p></details>
+<a class="feedback" href="https://github.com/applelee-coder/moyu-toolbox/issues" target="_blank" rel="noopener noreferrer">在 GitHub 反馈问题 ↗</a><small>反馈公开可见，请隐去个人信息。</small>
+</dialog>
+<dialog id="privacy"><button class="close" aria-label="关闭">×</button><h2>隐私说明</h2><p>桌面应用无需单独注册。打卡、练习与设置保存在本机。活跃提醒只读取系统空闲时长，不读取按键内容、屏幕和浏览历史。</p><p>官网托管、检查新版和从 GitHub 同步词库会产生普通网络请求，服务方可能收到 IP 地址等连接信息。应用不随请求上传学习记录。Windows 内测版暂未接入使用统计。Mac 版自愿参与统计时，Cloudflare 会根据下载请求的 IP 估算国家和省州。统计库记录随机标识的摘要、版本、日期、安装包校验通过次数与地区，或应用首次参与和当日活跃标记。两类标识独立，记录保留 30 天，不保存原始 IP 和练习内容。Mac 应用内可在「设置 → 通用」关闭。</p></dialog>
+<dialog id="versions"><button class="close" aria-label="关闭">×</button><h2>版本记录</h2><h3>Windows 内测版 1</h3><p>开放两分钟跟练、喝水打卡、英语练习和久坐提醒。解压后即可试用。</p><button data-show="win">查看 Windows 内测版</button><h3>Mac 2.7.2</h3><p>已通过 Apple 公证。支持自愿分享使用统计，可在「设置 → 通用」关闭。</p><h3>Mac 2.7.1 · 内测</h3><p>已接入官网版本检查。在「设置 → 通用」里可手动检查新版。</p><h3>Mac 2.7 · 内测</h3><p>支持 Apple 芯片与 Intel。改用 DMG 安装包，新增首次引导、登录时启动和版本检查入口。</p><h3>Mac 2.6</h3><p>最小化会暂停跟练，关闭会保存记录并退出。</p></dialog>
+<dialog id="share"><button class="close" aria-label="关闭">×</button><h2 id="tip">复制官网链接</h2><p id="hint">用 Mac 或 Windows 电脑打开网址。</p><input aria-label="官网网址" readonly></dialog>
 </body></html>
